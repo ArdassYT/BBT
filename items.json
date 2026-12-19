@@ -1,0 +1,1943 @@
+{
+  "case": {
+    "name": "Yılbaşı Kasası",
+    "price": 25
+  },
+  "rarities": {
+    "mil": {
+      "name": "Sıradan",
+      "color": "var(--r2)",
+      "weight": 7992
+    },
+    "lim": {
+      "name": "Özel",
+      "color": "var(--r3)",
+      "weight": 1598
+    },
+    "cls": {
+      "name": "Nadir",
+      "color": "var(--r4)",
+      "weight": 320
+    },
+    "cov": {
+      "name": "Efsanevi",
+      "color": "var(--r5)",
+      "weight": 64
+    },
+    "gold": {
+      "name": "Altın",
+      "color": "var(--r6)",
+      "weight": 26
+    }
+  },
+  "items": [
+    {
+      "id": "abdulkerim-durmaz-aaaa",
+      "name": "Abdulkerim Durmaz - Aaaa",
+      "rarity": "mil",
+      "price": 160.84,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/r1sj43.mp4"
+    },
+    {
+      "id": "al-beni-lan",
+      "name": "Al beni lan",
+      "rarity": "mil",
+      "price": 60.57,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/shyrhr.mp4"
+    },
+    {
+      "id": "nasil-yapicaz-ablam-onu-be",
+      "name": "Nasıl yapıcaz ablam onu be?",
+      "rarity": "lim",
+      "price": 336.85,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/hwjtsk.mp4"
+    },
+    {
+      "id": "idare-edemem-anne",
+      "name": "İdare edemem anne",
+      "rarity": "mil",
+      "price": 44.01,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/8fxs9n.mp4"
+    },
+    {
+      "id": "al-kirdin-kirdin",
+      "name": "Al kırdın kırdın",
+      "rarity": "mil",
+      "price": 111.99,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/uhnu7n.mp4"
+    },
+    {
+      "id": "sen-ne-anlarsin-modadan",
+      "name": "Sen ne anlarsın modadan",
+      "rarity": "mil",
+      "price": 166.21,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/4d4j6x.mp4"
+    },
+    {
+      "id": "hayirdir-ingiltere-prensiyle-mi-konusuyorum",
+      "name": "Hayırdır İngiltere prensiyle mi konuşuyorum?",
+      "rarity": "lim",
+      "price": 287.27,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/21skqp.mp4"
+    },
+    {
+      "id": "buruk-sevinc",
+      "name": "Buruk sevinç",
+      "rarity": "mil",
+      "price": 140.35,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/wu44p8.mp4"
+    },
+    {
+      "id": "yapragim",
+      "name": "Yaprağım",
+      "rarity": "mil",
+      "price": 122.17,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/ghu6g8.mp4"
+    },
+    {
+      "id": "efekan-yapma-oglum",
+      "name": "Efekan Yapma Oğlum",
+      "rarity": "mil",
+      "price": 130.89,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/ey73io.mp4"
+    },
+    {
+      "id": "komsulara-karsi-cok-ayip-oldu",
+      "name": "Komşulara karşı çok ayıp oldu",
+      "rarity": "mil",
+      "price": 72.38,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/msmgi7.mp4"
+    },
+    {
+      "id": "tamam-o-zaman-julide-olsun",
+      "name": "Tamam o zaman Jülide olsun",
+      "rarity": "mil",
+      "price": 46.16,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/0y9h15.mp4"
+    },
+    {
+      "id": "baba-tamam",
+      "name": "Baba tamam",
+      "rarity": "mil",
+      "price": 78.68,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/th053f.mp4"
+    },
+    {
+      "id": "turkce-bilmiyor-merhaba",
+      "name": "Türkçe bilmiyor - Merhaba",
+      "rarity": "mil",
+      "price": 132.59,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/5x5pid.mp4"
+    },
+    {
+      "id": "la-ibo-bi-sey-oldu-mu",
+      "name": "La ibo bi şey oldu mu?",
+      "rarity": "lim",
+      "price": 243.65,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/5f9zkc.mp4"
+    },
+    {
+      "id": "kim-go-u-elledi-benim",
+      "name": "Kim gö***ü elledi benim",
+      "rarity": "mil",
+      "price": 202.59,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/pe2aja.mp4"
+    },
+    {
+      "id": "okuyom-ben-ya",
+      "name": "Okuyom ben ya",
+      "rarity": "mil",
+      "price": 90.57,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/vw22b0.mp4"
+    },
+    {
+      "id": "bos-cuzdani-gosteren-adam",
+      "name": "Boş cüzdanı gösteren adam",
+      "rarity": "mil",
+      "price": 180.57,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/ckp1iu.mp4"
+    },
+    {
+      "id": "millet-oluyor-be",
+      "name": "Millet ölüyor be",
+      "rarity": "mil",
+      "price": 130.23,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/1lh2re.mp4"
+    },
+    {
+      "id": "sen-kendini-kimlerle-mukayese-ediyorsun-ibrahim",
+      "name": "Sen kendini kimlerle mukayese ediyorsun İbrahim?",
+      "rarity": "mil",
+      "price": 176.87,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/cw7ahk.mp4"
+    },
+    {
+      "id": "guzel-ama-ingilicce",
+      "name": "Güzel ama ingiliççe",
+      "rarity": "lim",
+      "price": 249.05,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/2wf6gp.mp4"
+    },
+    {
+      "id": "su-anda-musait-degilim",
+      "name": "Şu anda müsait değilim",
+      "rarity": "mil",
+      "price": 121.54,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/zhsuuf.mp4"
+    },
+    {
+      "id": "s-ktir-or-pi-cocigi",
+      "name": "S*ktir Or*pi Çocigi",
+      "rarity": "mil",
+      "price": 112.17,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/g9icp1.mp4"
+    },
+    {
+      "id": "aynisini-yapiyor",
+      "name": "Aynısını yapıyor",
+      "rarity": "lim",
+      "price": 294.31,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/ea0vt3.mp4"
+    },
+    {
+      "id": "o-uspu-seyhan",
+      "name": "O*uspu Seyhan",
+      "rarity": "mil",
+      "price": 42.05,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/c6vr0l.mp4"
+    },
+    {
+      "id": "sevgili-musa",
+      "name": "Sevgili Musa",
+      "rarity": "lim",
+      "price": 365.27,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/ubelrz.mp4"
+    },
+    {
+      "id": "hayir-altima-sictim",
+      "name": "Hayır altıma sıçtım",
+      "rarity": "mil",
+      "price": 191.41,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/roxjml.mp4"
+    },
+    {
+      "id": "devlet-bahceli-puskevit",
+      "name": "Devlet Bahçeli - Püskevit",
+      "rarity": "mil",
+      "price": 101.16,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/65psoa.mp4"
+    },
+    {
+      "id": "ne-bileyim-yani-ne-diyeceksin",
+      "name": "Ne bileyim yani ne diyeceksin",
+      "rarity": "mil",
+      "price": 39.11,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/864feu.mp4"
+    },
+    {
+      "id": "money-is-money-lan",
+      "name": "Money is money lan",
+      "rarity": "lim",
+      "price": 252.46,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/pbb5av.mp4"
+    },
+    {
+      "id": "bunu-tutuyorum-cunku-elimde-su-an",
+      "name": "Bunu tutuyorum çünkü elimde şu an",
+      "rarity": "mil",
+      "price": 74.75,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/g4ehfk.mp4"
+    },
+    {
+      "id": "benimki-beni-taniyorlar",
+      "name": "Benimki beni tanıyorlar",
+      "rarity": "mil",
+      "price": 108.54,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/usnc7i.mp4"
+    },
+    {
+      "id": "eee-gel-sen-konus",
+      "name": "Eee gel sen konuş",
+      "rarity": "mil",
+      "price": 160.43,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/r9cnpz.mp4"
+    },
+    {
+      "id": "salonu-da-balkona-katak-mi",
+      "name": "Salonu da balkona katak mı?",
+      "rarity": "mil",
+      "price": 76.6,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/sex3z8.mp4"
+    },
+    {
+      "id": "sol-yanim-selam",
+      "name": "Sol yanım selam",
+      "rarity": "mil",
+      "price": 89.51,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/gl4qko.mp4"
+    },
+    {
+      "id": "amin",
+      "name": "Amin",
+      "rarity": "mil",
+      "price": 75.61,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/bjgeiz.mp4"
+    },
+    {
+      "id": "versene",
+      "name": "Versene",
+      "rarity": "mil",
+      "price": 219.35,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/by9zyq.mp4"
+    },
+    {
+      "id": "gunaydin-pardon-iyi-gunler",
+      "name": "Günaydın pardon iyi günler",
+      "rarity": "mil",
+      "price": 15.59,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/dwi42i.mp4"
+    },
+    {
+      "id": "abi-acelem-var",
+      "name": "Abi acelem var",
+      "rarity": "mil",
+      "price": 215.0,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/6b6tu4.mp4"
+    },
+    {
+      "id": "bi-sey-yok",
+      "name": "Bi şey yok",
+      "rarity": "lim",
+      "price": 258.36,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/x90bri.mp4"
+    },
+    {
+      "id": "bak-g-tume-donum-gorunuyor",
+      "name": "Bak g*tüme donum görünüyor",
+      "rarity": "lim",
+      "price": 269.79,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/znl2xv.mp4"
+    },
+    {
+      "id": "burayi-terk-et",
+      "name": "Burayı terk et",
+      "rarity": "mil",
+      "price": 153.53,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/2sv7w6.mp4"
+    },
+    {
+      "id": "oyle-bir-icimden-geldi-aslinda-bu-yoktu",
+      "name": "Öyle bir içimden geldi aslında bu yoktu",
+      "rarity": "mil",
+      "price": 227.67,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/oudlv5.mp4"
+    },
+    {
+      "id": "tavuk-pansuman",
+      "name": "Tavuğuna pansuman yaptıramayan adam",
+      "rarity": "mil",
+      "price": 237.8,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/62no39.mp4"
+    },
+    {
+      "id": "sureyya-hanim-in-muhtesem-degisimi",
+      "name": "Süreyya Hanım'ın muhteşem değişimi",
+      "rarity": "mil",
+      "price": 168.22,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/bwzev2.mp4"
+    },
+    {
+      "id": "beter-ali-yarra",
+      "name": "Beter Ali - Yarra",
+      "rarity": "mil",
+      "price": 194.75,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/vd1q7w.mp4"
+    },
+    {
+      "id": "alo-nedir-cevap-yarramin-basi",
+      "name": "Alo nedir cevap? Yarra*mın başı",
+      "rarity": "mil",
+      "price": 5.0,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/vqi2us.mp4"
+    },
+    {
+      "id": "nil-anka-ummu-gulsum",
+      "name": "Nil Anka - Ümmü Gülsüm",
+      "rarity": "mil",
+      "price": 89.22,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/1ettal.mp4"
+    },
+    {
+      "id": "cansel-get-over-here",
+      "name": "Cansel get over here",
+      "rarity": "mil",
+      "price": 166.96,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/wl9yd1.mp4"
+    },
+    {
+      "id": "bi-degisiklik-olsun-biktik-ya",
+      "name": "Bi değişiklik olsun bıktık ya",
+      "rarity": "lim",
+      "price": 263.34,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/gp33x7.mp4"
+    },
+    {
+      "id": "sen-balik-kopekisini-gordun",
+      "name": "Sen balık köpekisini gördün?",
+      "rarity": "mil",
+      "price": 51.35,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/1wgl1w.mp4"
+    },
+    {
+      "id": "haymanaliyim",
+      "name": "Haymanalıyım",
+      "rarity": "mil",
+      "price": 83.53,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/ju5cdt.mp4"
+    },
+    {
+      "id": "sadece-10-liramin-olmasi-sifir-liramin-olmasindan-daha-cok-canimi-yakiyor",
+      "name": "Sadece 10 liramın olması sıfır liramın olmasından daha çok canımı yakıyor",
+      "rarity": "mil",
+      "price": 170.31,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/gkqy7u.mp4"
+    },
+    {
+      "id": "cins-fark-etmiyor-herkese-kuruluyor",
+      "name": "Cins fark etmiyor herkese kuruluyor",
+      "rarity": "lim",
+      "price": 330.47,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/5f1auy.mp4"
+    },
+    {
+      "id": "nasil-teoman",
+      "name": "Nasıl ? teoman",
+      "rarity": "mil",
+      "price": 195.04,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/5mwcci.mp4"
+    },
+    {
+      "id": "hadi-bizi-kandirdin-allah-i-da-mi-kandiracan",
+      "name": "Hadi bizi kandırdın Allah'ı da mı kandıracan",
+      "rarity": "mil",
+      "price": 135.7,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/cj37n1.mp4"
+    },
+    {
+      "id": "cok-gezenin-ayagina-bok-bulasir",
+      "name": "Çok gezenin ayağına bok bulaşır",
+      "rarity": "mil",
+      "price": 160.62,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/vj80ua.mp4"
+    },
+    {
+      "id": "iyi-ki-dogdun-mizaffer",
+      "name": "İyi ki doğdun mızaffer",
+      "rarity": "mil",
+      "price": 157.16,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/emth0a.mp4"
+    },
+    {
+      "id": "noluyo-lan",
+      "name": "Noluyo lan?",
+      "rarity": "mil",
+      "price": 188.08,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/5313nu.mp4"
+    },
+    {
+      "id": "barbara-herhalde-barbara-manken-olan",
+      "name": "Barbara herhalde; Barbara, manken olan",
+      "rarity": "mil",
+      "price": 71.82,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/ej3etk.mp4"
+    },
+    {
+      "id": "anlayamazsiniz",
+      "name": "Anlayamazsınız",
+      "rarity": "lim",
+      "price": 248.4,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/b1w2ed.mp4"
+    },
+    {
+      "id": "cemil-olabilir-mi",
+      "name": "Cemil olabilir mi?",
+      "rarity": "mil",
+      "price": 172.78,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/oi3bq6.mp4"
+    },
+    {
+      "id": "konus-artik",
+      "name": "Konuş artık",
+      "rarity": "cls",
+      "price": 443.59,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/xhxmkl.mp4"
+    },
+    {
+      "id": "boyle-bir-sey-olabilir-mi-ya",
+      "name": "Böyle bir şey olabilir mi ya?",
+      "rarity": "mil",
+      "price": 233.16,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/esfmu8.mp4"
+    },
+    {
+      "id": "ogrentmenler-gunun-kutlu-olsun-kanks",
+      "name": "Öğrentmenler günün kutlu olsun kanks",
+      "rarity": "mil",
+      "price": 218.36,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/9v9ky5.mp4"
+    },
+    {
+      "id": "boyle-yerde-icilir",
+      "name": "Böyle yerde içilir",
+      "rarity": "mil",
+      "price": 203.62,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/mwdlyw.mp4"
+    },
+    {
+      "id": "hayirdir-kardes-hayiydiy-gades",
+      "name": "Hayırdır kardeş ? hayıydıy gadeş",
+      "rarity": "mil",
+      "price": 137.83,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/o12l11.mp4"
+    },
+    {
+      "id": "aynen-aynen-neler-yapiyor-p-cler",
+      "name": "Aynen aynen neler yapıyor p*çler",
+      "rarity": "mil",
+      "price": 207.44,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/fj9c4r.mp4"
+    },
+    {
+      "id": "ufo-tarikati-hakkinda-ne-dusunuyorsunuz",
+      "name": "Ufo tarikatı hakkında ne düşünüyorsunuz?",
+      "rarity": "mil",
+      "price": 13.77,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/arz3lu.mp4"
+    },
+    {
+      "id": "neye-bakiyon-lan-kurabiye-var-simit-var",
+      "name": "Neye bakıyon lan? Kurabiye var simit var",
+      "rarity": "lim",
+      "price": 288.08,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/ntia6i.mp4"
+    },
+    {
+      "id": "yav-sen-ne-bicim-bi-insansin",
+      "name": "Yav sen ne biçim bi insansın",
+      "rarity": "mil",
+      "price": 61.2,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://komikoloji.com/media/videos/yav-sen-ne-bicim-bi-insansin-05bfa99e-51a5-4345-9d4b-04d7f627222e.mp4"
+    },
+    {
+      "id": "ato-kafa-ati-atoo-koyunla-seyehat",
+      "name": "Ato kafa ati - Koyunla aynı arabada seyehat",
+      "rarity": "mil",
+      "price": 188.76,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/bz03zh.mp4"
+    },
+    {
+      "id": "oglum-bu-ne-lan-hahahah",
+      "name": "Oğlum bu ne lan? hahahah",
+      "rarity": "lim",
+      "price": 297.88,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/l7ogap.mp4"
+    },
+    {
+      "id": "baba-diyo-okulda-baska-cocuklar-da-var-diyo",
+      "name": "Baba diyo başka çocuklar da var okulda diyi",
+      "rarity": "mil",
+      "price": 148.82,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/3ub6cj.mp4"
+    },
+    {
+      "id": "cok-esma-cok",
+      "name": "Çök Esma çök",
+      "rarity": "mil",
+      "price": 37.87,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/4w3ls9.mp4"
+    },
+    {
+      "id": "kimse-gormeden",
+      "name": "Kimse görmeden",
+      "rarity": "mil",
+      "price": 228.6,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/dwtygn.mp4"
+    },
+    {
+      "id": "biz-de-deriniz",
+      "name": "Biz de deriniz",
+      "rarity": "lim",
+      "price": 317.01,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/gk1gvf.mp4"
+    },
+    {
+      "id": "anladin-mi-boyle-oldu",
+      "name": "Anladın mı? Böyle oldu",
+      "rarity": "lim",
+      "price": 301.71,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/aouaph.mp4"
+    },
+    {
+      "id": "kalk-lan-ise-gidecen",
+      "name": "Kalk lan işe gidecen",
+      "rarity": "mil",
+      "price": 176.39,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/csk1vo.mp4"
+    },
+    {
+      "id": "guvenlikle-alakali-hicbir-sikintimiz-yok",
+      "name": "Güvenlikle alakalı hiçbir sıkıntımız yok",
+      "rarity": "mil",
+      "price": 157.21,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/4brxvw.mp4"
+    },
+    {
+      "id": "benim-bunlara-zaafim-var",
+      "name": "Benim bunlara zaafım var",
+      "rarity": "mil",
+      "price": 63.98,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/6e9vfb.mp4"
+    },
+    {
+      "id": "cok-mu-komik",
+      "name": "Çok mu komik",
+      "rarity": "mil",
+      "price": 15.89,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/e4c36t.mp4"
+    },
+    {
+      "id": "ben-hic-goturmemisim",
+      "name": "Ben hiç götürmemişim",
+      "rarity": "mil",
+      "price": 134.66,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/0z9nrv.mp4"
+    },
+    {
+      "id": "cok-tepkiliyim",
+      "name": "Çok tepkiliyim",
+      "rarity": "mil",
+      "price": 112.73,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/xg24cl.mp4"
+    },
+    {
+      "id": "siginmacilar-gitsinler-mi-kalsinlar-mi",
+      "name": "Sığınmacılar gitsinler mi kalsınlar mı",
+      "rarity": "lim",
+      "price": 245.34,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/you5ka.mp4"
+    },
+    {
+      "id": "kan-benim-damar-benim",
+      "name": "Kan benim damar benim",
+      "rarity": "mil",
+      "price": 51.79,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/8zo1lv.mp4"
+    },
+    {
+      "id": "herkesin-hayatina-kimse-karisamaz",
+      "name": "Herkesin hayatına kimse karışamaz",
+      "rarity": "mil",
+      "price": 128.03,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/7zsbao.mp4"
+    },
+    {
+      "id": "hayat-bana-waikiki-vay-vay",
+      "name": "Hayat bana waikiki vay vay",
+      "rarity": "mil",
+      "price": 154.36,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/n434zb.mp4"
+    },
+    {
+      "id": "oglum-fransa",
+      "name": "Oğlum fransa",
+      "rarity": "mil",
+      "price": 239.72,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/v3b2wd.mp4"
+    },
+    {
+      "id": "burdayim-be-burdayim",
+      "name": "Burdayım be burdayım",
+      "rarity": "mil",
+      "price": 223.35,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/ptpyb5.mp4"
+    },
+    {
+      "id": "alageyik-siirini-okuyan-kiz",
+      "name": "Alageyik şiirini okuyan kız",
+      "rarity": "mil",
+      "price": 153.45,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/dx5taa.mp4"
+    },
+    {
+      "id": "yok-ya-allah-allah",
+      "name": "Yok ya? Allah allah",
+      "rarity": "mil",
+      "price": 196.97,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/7glk3n.mp4"
+    },
+    {
+      "id": "artist-mi-artist-ne-arar-la-pazarda",
+      "name": "Artist mi? Artist ne arar la pazarda?",
+      "rarity": "mil",
+      "price": 114.58,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/73cr5j.mp4"
+    },
+    {
+      "id": "serefsizim-benim-aklima-gelmisti",
+      "name": "Şerefsizim benim aklıma gelmişti",
+      "rarity": "mil",
+      "price": 60.83,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/7anahk.mp4"
+    },
+    {
+      "id": "benim-canim-gecen-gun-meyve-suyu-istedi-alamadim-yaaa",
+      "name": "Benim canım geçen gün meyve suyu istedi alamadım yaaa",
+      "rarity": "mil",
+      "price": 178.63,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/07ygel.mp4"
+    },
+    {
+      "id": "zamaninda-gidemedik",
+      "name": "Zamanında gidemedik",
+      "rarity": "mil",
+      "price": 205.67,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/e3w5d7.mp4"
+    },
+    {
+      "id": "ibrahim-tatlises-fark-var",
+      "name": "İbrahim Tatlıses - Fark var",
+      "rarity": "mil",
+      "price": 87.83,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/d9e3bv.mp4"
+    },
+    {
+      "id": "beni-dovduler-abi-dedigin-zaman-p-zevenklerin-elinden-gittim-aldim",
+      "name": "Beni dövdüler abi dediğin zaman p*zevenklerin elinden gittim aldım",
+      "rarity": "mil",
+      "price": 155.76,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/dt4cns.mp4"
+    },
+    {
+      "id": "sefilleri-yazan-victor-hugoyu-cagir-buraya",
+      "name": "Sefilleri yazan Victor Hugoyu çağır buraya",
+      "rarity": "mil",
+      "price": 50.95,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/mqj3wh.mp4"
+    },
+    {
+      "id": "yeter-ulan-yeter",
+      "name": "Yeter ulan yeter",
+      "rarity": "mil",
+      "price": 155.73,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/8tpgdl.mp4"
+    },
+    {
+      "id": "ilkkan-seni-hic-dinlemedim-ama-bence-haksizsin",
+      "name": "İlkkan seni hiç dinlemedim ama bence haksızsın",
+      "rarity": "lim",
+      "price": 311.04,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/hy36ia.mp4"
+    },
+    {
+      "id": "belediyemizin-bir-hizmeti-daha",
+      "name": "Belediyemizin bir hizmeti daha",
+      "rarity": "mil",
+      "price": 149.74,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/59awwo.mp4"
+    },
+    {
+      "id": "yirmaga-gideyrum",
+      "name": "Yirmağa gideyrum",
+      "rarity": "mil",
+      "price": 155.29,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/8b07gi.mp4"
+    },
+    {
+      "id": "yasada-boyle-bir-sey-yok-komutar-bey",
+      "name": "Yasada böyle bir şey yok komutar bey",
+      "rarity": "mil",
+      "price": 177.82,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://komikoloji.com/media/videos/yasada-boyle-bir-sey-yok-komutar-bey-414541b5-33bd-449c-ba0c-ad5474d43bc4.mp4"
+    },
+    {
+      "id": "sen-de-bunu-yedin",
+      "name": "Sen de bunu yedin?",
+      "rarity": "mil",
+      "price": 174.48,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/eft29y.mp4"
+    },
+    {
+      "id": "ne-dedi-ne-dedi",
+      "name": "Ne dedi ne dedi?",
+      "rarity": "cov",
+      "price": 455.54,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/6ab6m1.mp4"
+    },
+    {
+      "id": "nereye-sicacaklar-ya",
+      "name": "Nereye sıçacaklar ya?",
+      "rarity": "mil",
+      "price": 60.89,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/gaztf2.mp4"
+    },
+    {
+      "id": "beyin-bedava",
+      "name": "Beyin bedava",
+      "rarity": "mil",
+      "price": 75.47,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/tc9lcr.mp4"
+    },
+    {
+      "id": "yalan-soyleme-inanmiyom",
+      "name": "Yalan söyleme inanmıyom",
+      "rarity": "mil",
+      "price": 150.65,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/wulyn9.mp4"
+    },
+    {
+      "id": "moralim-bozuktur-bana-dokunma",
+      "name": "Moralım bozuktur bana dokunma",
+      "rarity": "mil",
+      "price": 15.25,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/p751dw.mp4"
+    },
+    {
+      "id": "seninle-ayri-konusacagim",
+      "name": "Seninle ayrı konuşacağım",
+      "rarity": "mil",
+      "price": 200.35,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/lq6m85.mp4"
+    },
+    {
+      "id": "kac-yasindasin-sen",
+      "name": "Kaç yaşındasın sen?",
+      "rarity": "mil",
+      "price": 120.46,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/tqxgzk.mp4"
+    },
+    {
+      "id": "ne-salak-salak-sorular-bunlar-ya",
+      "name": "Ne salak salak sorular bunlar ya",
+      "rarity": "mil",
+      "price": 175.43,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/kipibd.mp4"
+    },
+    {
+      "id": "nereye-gidiyorsun",
+      "name": "Nereye gidiyorsun?",
+      "rarity": "mil",
+      "price": 204.13,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/d7keyg.mp4"
+    },
+    {
+      "id": "andi-ne-la-sey-mi-dostum",
+      "name": "Andı ne la? Şey mi dostum?",
+      "rarity": "mil",
+      "price": 130.48,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/ljzpcp.mp4"
+    },
+    {
+      "id": "selam-sana-imparator",
+      "name": "Selam sana imparator !",
+      "rarity": "mil",
+      "price": 194.37,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/rf0p1r.mp4"
+    },
+    {
+      "id": "sizce-allah-in-evi-kapali-olabilir-mi",
+      "name": "Sizce Allah'ın evi kapalı olabilir mi?",
+      "rarity": "mil",
+      "price": 27.56,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/ptze3t.mp4"
+    },
+    {
+      "id": "evde-butun-gun-yatakta",
+      "name": "Evde bütün gün yatakta",
+      "rarity": "mil",
+      "price": 168.15,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/56rat9.mp4"
+    },
+    {
+      "id": "bunlar-bizim-komutanim",
+      "name": "Bunlar bizim komutanım",
+      "rarity": "lim",
+      "price": 256.47,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/8srpfh.mp4"
+    },
+    {
+      "id": "otobis-kalkmiyor",
+      "name": "Otobis kalkmıyor",
+      "rarity": "mil",
+      "price": 97.61,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/aod9oh.mp4"
+    },
+    {
+      "id": "hangi-gerizekali-hazirladi-bu-kese-kagidini",
+      "name": "Hangi gerizekalı hazırladı bu kese kağıdını",
+      "rarity": "lim",
+      "price": 278.0,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/hcyz7m.mp4"
+    },
+    {
+      "id": "ben-kutlamiyorum",
+      "name": "Ben kutlamıyorum",
+      "rarity": "mil",
+      "price": 87.99,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/i6bdmn.mp4"
+    },
+    {
+      "id": "kopeksin-kopek-al-yuzugunu",
+      "name": "Köpeksin köpek - Al yüzüğünü",
+      "rarity": "mil",
+      "price": 133.71,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/11j465.mp4"
+    },
+    {
+      "id": "40-yapar",
+      "name": "40 yapar",
+      "rarity": "lim",
+      "price": 304.17,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/k60kkp.mp4"
+    },
+    {
+      "id": "ogretmenim-sonunu-dusunen-kahraman-olamaz",
+      "name": "Öğretmenim sonunu düşünen kahraman olamaz",
+      "rarity": "mil",
+      "price": 77.48,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/wm5x3x.mp4"
+    },
+    {
+      "id": "yerler-kaymiyo-yalniz",
+      "name": "Yerler kaymıyo yalnız",
+      "rarity": "mil",
+      "price": 22.09,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://komikoloji.com/media/videos/yerler-kaymiyo-yalniz-ad834234-6bb6-4752-a66e-a3fd75460059.mp4"
+    },
+    {
+      "id": "hicbir-sey-bildigim-yok",
+      "name": "Hiçbir şey bildiğim yok",
+      "rarity": "mil",
+      "price": 195.91,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/1kvuo5.mp4"
+    },
+    {
+      "id": "biz-adi-gecenlerin-pek-coguyla-rakip-bile-degiliz",
+      "name": "Biz adı geçenlerin pek çoğuyla rakip bile değiliz",
+      "rarity": "mil",
+      "price": 221.23,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/dfdvup.mp4"
+    },
+    {
+      "id": "vasatin-ustu",
+      "name": "Vasatın üstü",
+      "rarity": "mil",
+      "price": 93.59,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/jlq4ny.mp4"
+    },
+    {
+      "id": "ahmet-dusme",
+      "name": "Ahmet düşme",
+      "rarity": "mil",
+      "price": 208.83,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/bezaqu.mp4"
+    },
+    {
+      "id": "hava-soguk-mu",
+      "name": "Hava soğuk mu?",
+      "rarity": "mil",
+      "price": 183.4,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/ki05dm.mp4"
+    },
+    {
+      "id": "vermicem-vermicem",
+      "name": "Vermicem vermicem",
+      "rarity": "mil",
+      "price": 37.27,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/32qg3s.mp4"
+    },
+    {
+      "id": "benim-adim-cafer",
+      "name": "Benim adım cafer",
+      "rarity": "mil",
+      "price": 89.25,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/bipunp.mp4"
+    },
+    {
+      "id": "hiko-baba-dalga-geciyor",
+      "name": "Hiko baba dalga geçiyor",
+      "rarity": "lim",
+      "price": 261.94,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/z3q1ud.mp4"
+    },
+    {
+      "id": "acim",
+      "name": "Açım",
+      "rarity": "mil",
+      "price": 226.29,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/tmyo29.mp4"
+    },
+    {
+      "id": "ben-allahtan-gorevli-mehdiyim",
+      "name": "Ben allahtan görevli mehdiyim",
+      "rarity": "mil",
+      "price": 187.67,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/8lpko5.mp4"
+    },
+    {
+      "id": "sen-niye-cikacan",
+      "name": "Sen niye çıkacan",
+      "rarity": "lim",
+      "price": 260.07,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/grkukk.mp4"
+    },
+    {
+      "id": "bana-para-ver",
+      "name": "Bana para ver",
+      "rarity": "mil",
+      "price": 58.7,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/zo0qkj.mp4"
+    },
+    {
+      "id": "biraz-girgir-samata-olsun-dedim-ya",
+      "name": "Biraz gırgır şamata olsun dedim ya",
+      "rarity": "lim",
+      "price": 344.99,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/q1iq27.mp4"
+    },
+    {
+      "id": "kargolar-seffafs-mi",
+      "name": "Kargolar şeffafs mı?",
+      "rarity": "mil",
+      "price": 98.45,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/of5dil.mp4"
+    },
+    {
+      "id": "ankara-dikkat-etsin-hareketlerine",
+      "name": "Ankara dikkat etsin hareketlerine",
+      "rarity": "cls",
+      "price": 367.79,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/wb4vkx.mp4"
+    },
+    {
+      "id": "teskilatin-numarasini-gonderin-bana",
+      "name": "Teşkilatın numarasını gönderin bana",
+      "rarity": "mil",
+      "price": 174.48,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/n7nsh0.mp4"
+    },
+    {
+      "id": "evlenecem",
+      "name": "Evlenecem",
+      "rarity": "mil",
+      "price": 18.59,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/f6xdrn.mp4"
+    },
+    {
+      "id": "gunes-gidiyor-gunes",
+      "name": "Güneş gidiyor güneş",
+      "rarity": "mil",
+      "price": 189.71,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/zpjf4u.mp4"
+    },
+    {
+      "id": "bunlar-nasil-soru",
+      "name": "Bunlar nasıl soru?",
+      "rarity": "mil",
+      "price": 243.24,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/a1j2ky.mp4"
+    },
+    {
+      "id": "taam-taam-inandim-tamam",
+      "name": "Taam taam inandım tamam",
+      "rarity": "mil",
+      "price": 107.66,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/zbcnny.mp4"
+    },
+    {
+      "id": "cok-sukur-yarabbim",
+      "name": "Çok şükür yarabbim",
+      "rarity": "mil",
+      "price": 205.85,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/8z65cs.mp4"
+    },
+    {
+      "id": "var-dendi-e-var-dendiig",
+      "name": "Var dendi e var dendiiğ",
+      "rarity": "mil",
+      "price": 108.17,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/p00hiw.mp4"
+    },
+    {
+      "id": "beni-ilgilendirmiyor-hanimefendi",
+      "name": "Beni ilgilendirmiyor hanımefendi",
+      "rarity": "mil",
+      "price": 208.27,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/ldtnvq.mp4"
+    },
+    {
+      "id": "bir-anda-ben-dedim-hamileyim",
+      "name": "Bir anda ben dedim hamileyim",
+      "rarity": "mil",
+      "price": 215.07,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/6vlhuu.mp4"
+    },
+    {
+      "id": "seyretme-lan",
+      "name": "Seyretme lan",
+      "rarity": "mil",
+      "price": 82.7,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/hu5jfb.mp4"
+    },
+    {
+      "id": "4380",
+      "name": "4380",
+      "rarity": "mil",
+      "price": 188.33,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/nhr7r9.mp4"
+    },
+    {
+      "id": "ben-kaldim-kardes",
+      "name": "Ben kaldım kardeş",
+      "rarity": "lim",
+      "price": 256.83,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/kn216l.mp4"
+    },
+    {
+      "id": "benim-ahlakima-ters",
+      "name": "Benim ahlakıma ters",
+      "rarity": "gold",
+      "price": 500.0,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/z6a6cl.mp4"
+    },
+    {
+      "id": "burak-yilmaz-anne-anneg",
+      "name": "Burak Yılmaz - Anne anneğ",
+      "rarity": "mil",
+      "price": 231.87,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/31vz3k.mp4"
+    },
+    {
+      "id": "basaramadik-abi",
+      "name": "Başaramadık abi",
+      "rarity": "cls",
+      "price": 425.96,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/5ybygf.mp4"
+    },
+    {
+      "id": "oglum-gel-buraya-kirmizi-sortli",
+      "name": "Oğlum gel buraya kırmızı şortli",
+      "rarity": "lim",
+      "price": 285.98,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/9d2yi1.mp4"
+    },
+    {
+      "id": "bunlar-babadan-ogula-nesil-herhalde",
+      "name": "Bunlar babadan oğula nesil herhalde",
+      "rarity": "mil",
+      "price": 237.3,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/luq3vb.mp4"
+    },
+    {
+      "id": "o-kadar-degil-hocam",
+      "name": "O kadar değil hocam",
+      "rarity": "mil",
+      "price": 234.49,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/k8m5h1.mp4"
+    },
+    {
+      "id": "alonu-yolda-kaldik",
+      "name": "Alonu s*kim yolda kaldık",
+      "rarity": "mil",
+      "price": 43.0,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/7hutsy.mp4"
+    },
+    {
+      "id": "ceranin-borcun-anadin-mi",
+      "name": "Ceranın borcun anadın mı",
+      "rarity": "mil",
+      "price": 171.66,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/od3j5b.mp4"
+    },
+    {
+      "id": "gurcu-hamsisi",
+      "name": "Gürcü hamsisi p*çtir",
+      "rarity": "mil",
+      "price": 163.05,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/fb58av.mp4"
+    },
+    {
+      "id": "how-can-i-get-to-taksim",
+      "name": "How can i get to Taksim?",
+      "rarity": "mil",
+      "price": 46.04,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/ceiqkx.mp4"
+    },
+    {
+      "id": "benim-parami-gondersin",
+      "name": "Benim paramı göndersin",
+      "rarity": "mil",
+      "price": 197.2,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/wux6wd.mp4"
+    },
+    {
+      "id": "abi-bak-bak",
+      "name": "Abi bak bak",
+      "rarity": "mil",
+      "price": 133.07,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/5hvyvq.mp4"
+    },
+    {
+      "id": "yasin-poz-versene-oglum",
+      "name": "Yasin poz versene oğlum",
+      "rarity": "mil",
+      "price": 49.51,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://komikoloji.com/media/videos/yasin-poz-versene-oglum-b89c0cf8-f4be-479d-a71d-d9e7f8e4e94b.mp4"
+    },
+    {
+      "id": "eee-sonuc-ne",
+      "name": "Eee sonuç ne?",
+      "rarity": "lim",
+      "price": 308.36,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/9a8lv1.mp4"
+    },
+    {
+      "id": "kameraya-bakma",
+      "name": "Kameraya bakma y*rragım",
+      "rarity": "mil",
+      "price": 169.14,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/2xjgvx.mp4"
+    },
+    {
+      "id": "basladi-desene",
+      "name": "Başladı desene",
+      "rarity": "mil",
+      "price": 126.02,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/0hx3hb.mp4"
+    },
+    {
+      "id": "esarbini-yan-baglama-kurbanin-olayim",
+      "name": "Eşarbını yan bağlama kurbanın olayım",
+      "rarity": "mil",
+      "price": 110.04,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/crj7n1.mp4"
+    },
+    {
+      "id": "su-anda-kanunen-o-suclu",
+      "name": "Şu anda kanunen o suçlu",
+      "rarity": "mil",
+      "price": 189.84,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/vx37qf.mp4"
+    },
+    {
+      "id": "sen-abulhamit-i-savundun",
+      "name": "Sen Abulhamit'i savundun",
+      "rarity": "cls",
+      "price": 373.03,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/ijhotl.mp4"
+    },
+    {
+      "id": "ama-kafamiz-nasil-guzel",
+      "name": "Ama kafamız nasıl güzel",
+      "rarity": "mil",
+      "price": 192.47,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/qi4ola.mp4"
+    },
+    {
+      "id": "yavas-konusun-hic-anlamiyorum-sizi",
+      "name": "Yavaş konuşun hiç anlamıyorum sizi",
+      "rarity": "cls",
+      "price": 390.92,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://komikoloji.com/media/videos/yavas-konusun-hic-anlamiyorum-sizi-adc5461a-460c-4e18-883c-a4c375828631.mp4"
+    },
+    {
+      "id": "sen-milyar-sen-parayi-cekmissin",
+      "name": "Sen milyar sen parayı çekmişsin",
+      "rarity": "mil",
+      "price": 115.37,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/b2828e.mp4"
+    },
+    {
+      "id": "yapabiliyorum-anne",
+      "name": "Yapabiliyorum anne",
+      "rarity": "mil",
+      "price": 156.02,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/ruveno.mp4"
+    },
+    {
+      "id": "deli-melisin-ama-icimizde-en-akillisi-sensin",
+      "name": "Deli melisin ama içimizde en akıllısı sensin",
+      "rarity": "mil",
+      "price": 164.87,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/kcbjav.mp4"
+    },
+    {
+      "id": "mutlu-olmanin-formulu-nedir",
+      "name": "Mutlu  olmanın formülü nedir?",
+      "rarity": "mil",
+      "price": 14.47,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/uz95de.mp4"
+    },
+    {
+      "id": "sen-kimsin-lan-dedi",
+      "name": "Sen kimsin lan dedi",
+      "rarity": "mil",
+      "price": 48.73,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/hxl6yw.mp4"
+    },
+    {
+      "id": "keske-seni-tanimasaydim",
+      "name": "Keşke seni tanımasaydım",
+      "rarity": "lim",
+      "price": 321.62,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/ma4nej.mp4"
+    },
+    {
+      "id": "hemen-engellendin-kocum",
+      "name": "Hemen engellendin koçum",
+      "rarity": "mil",
+      "price": 192.53,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/d7rost.mp4"
+    },
+    {
+      "id": "off-terliyorum",
+      "name": "Off terliyorum",
+      "rarity": "mil",
+      "price": 148.93,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/1qx69x.mp4"
+    },
+    {
+      "id": "lan-para-nerde-para",
+      "name": "Lan para nerde para",
+      "rarity": "mil",
+      "price": 174.64,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/rv9qnh.mp4"
+    },
+    {
+      "id": "turk-milletinin-hepsinin-bayrami-kutlu-olsun",
+      "name": "Türk milletinin hepsinin bayramı kutlu olsun",
+      "rarity": "lim",
+      "price": 312.89,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/lsvg8s.mp4"
+    },
+    {
+      "id": "bu-benim-kaderim-kaderim-benim-bu",
+      "name": "Bu benim  kaderim kaderim benim bu",
+      "rarity": "mil",
+      "price": 126.49,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/by6s0y.mp4"
+    },
+    {
+      "id": "vay-koyayim-oglum-cok-uzuldum-lan",
+      "name": "Vay am*na koyayım oğlum çok üzüldüm lan",
+      "rarity": "cls",
+      "price": 378.3,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/1m9kyg.mp4"
+    },
+    {
+      "id": "abi-geldiler-abi",
+      "name": "Abi geldiler abi",
+      "rarity": "mil",
+      "price": 231.83,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/1y0heb.mp4"
+    },
+    {
+      "id": "yapacaginiz-isin-sokarim-yav",
+      "name": "S*kecem yapacağınız işin am*na sokarım yav",
+      "rarity": "mil",
+      "price": 199.69,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/cfetz1.mp4"
+    },
+    {
+      "id": "benim-dayimin-cocuklari-var-ya-mermiye-kafa-atiyorlar",
+      "name": "Benim dayımın çocukları var ya mermiye kafa atıyorlar",
+      "rarity": "lim",
+      "price": 264.65,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/cannk4.mp4"
+    },
+    {
+      "id": "ne-anlatiyon-be-abla-gozunu-seviyim-be-abi",
+      "name": "Ne anlatıyon be abla gözünü seviyim be abi",
+      "rarity": "lim",
+      "price": 292.97,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/q3i13d.mp4"
+    },
+    {
+      "id": "yoh-amuaa",
+      "name": "Yoh amuaa",
+      "rarity": "mil",
+      "price": 214.87,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/92ex0t.mp4"
+    },
+    {
+      "id": "safak-sezer-sasiriyor-orijinal",
+      "name": "Şafak Sezer şaşırıyor - orijinal",
+      "rarity": "mil",
+      "price": 221.05,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/cmhpu9.mp4"
+    },
+    {
+      "id": "sayin-bezmenler-lutfen-acar-misiniz-kapiyi",
+      "name": "Sayın Bezmenler lütfen açar mısınız kapıyı",
+      "rarity": "cls",
+      "price": 367.42,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/x77wf0.mp4"
+    },
+    {
+      "id": "ac-lan-kapiyi-unal-baba",
+      "name": "Aç lan kapıyı - ünal baba",
+      "rarity": "mil",
+      "price": 190.82,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/u3efcj.mp4"
+    },
+    {
+      "id": "yeter-artik-yeter-buramiza-geldi-nedir-bu-be",
+      "name": "Yeter artık yeter buramıza geldi nedir bu be",
+      "rarity": "lim",
+      "price": 256.17,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/qfjxj1.mp4"
+    },
+    {
+      "id": "atin-albumu",
+      "name": "Atın albümü",
+      "rarity": "mil",
+      "price": 96.86,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/y8qjwo.mp4"
+    },
+    {
+      "id": "hicbir-gelin-robot-degildir",
+      "name": "Hiçbir gelin robot değildir",
+      "rarity": "mil",
+      "price": 117.2,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/aypoyc.mp4"
+    },
+    {
+      "id": "keep-going-on",
+      "name": "Keep going on",
+      "rarity": "mil",
+      "price": 122.54,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/poaa44.mp4"
+    },
+    {
+      "id": "ray-malifalitiko",
+      "name": "Ray malifalitiko",
+      "rarity": "mil",
+      "price": 109.33,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/ssxtiv.mp4"
+    },
+    {
+      "id": "tamam-tamam-sakin",
+      "name": "Tamam tamam sakin",
+      "rarity": "mil",
+      "price": 139.35,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/1ozmox.mp4"
+    },
+    {
+      "id": "ejderha-goren-masum-koylu",
+      "name": "Ejderha gören masum köylü",
+      "rarity": "mil",
+      "price": 87.93,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/x70rkt.mp4"
+    },
+    {
+      "id": "ne-dedin-sen",
+      "name": "Ne dedin sen - Hande Ataizi ve Sevda Demirel",
+      "rarity": "lim",
+      "price": 256.65,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/gir9be.mp4"
+    },
+    {
+      "id": "eee-simdi-sen-naneyi-yemedin-mi",
+      "name": "Eee şimdi sen naneyi yemedin mi?",
+      "rarity": "mil",
+      "price": 101.62,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/g6px3j.mp4"
+    },
+    {
+      "id": "bizim-toremize-gore-senin-olum-hakkin-gelmistir",
+      "name": "Bizim töremize göre senin ölüm hakkın gelmiştir",
+      "rarity": "mil",
+      "price": 139.45,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/dkzmsd.mp4"
+    },
+    {
+      "id": "allah-im-beni-kor-et",
+      "name": "Allah'ım beni kör et",
+      "rarity": "lim",
+      "price": 324.62,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/vt7x6y.mp4"
+    },
+    {
+      "id": "dedeye-sahip-cikalim",
+      "name": "Dedeye sahip çıkalım",
+      "rarity": "mil",
+      "price": 94.22,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/jhw2jy.mp4"
+    },
+    {
+      "id": "bana-anlat-gebes-kaplumbaga",
+      "name": "Bana anlat gebeş kaplumbağa",
+      "rarity": "mil",
+      "price": 99.99,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/jmmij8.mp4"
+    },
+    {
+      "id": "ne-bileyim-olcmedim-ki",
+      "name": "Ne bileyim ölçmedim ki",
+      "rarity": "mil",
+      "price": 108.05,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/081hm6.mp4"
+    },
+    {
+      "id": "hosgeldiniz-nerden-ciktiniz",
+      "name": "Hoşgeldiniz nerden çıktınız?",
+      "rarity": "mil",
+      "price": 135.25,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/3qyxfu.mp4"
+    },
+    {
+      "id": "baba-alo-asansorde-kaldik",
+      "name": "Baba - alo asansörde kaldık",
+      "rarity": "mil",
+      "price": 55.55,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/j4awei.mp4"
+    },
+    {
+      "id": "akiyo-bu-aksam-masallah",
+      "name": "Akıyo bu akşam maşallah",
+      "rarity": "mil",
+      "price": 200.8,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/mw5vg4.mp4"
+    },
+    {
+      "id": "helal-etmiyem",
+      "name": "Helal etmiyem",
+      "rarity": "mil",
+      "price": 78.81,
+      "emoji": "🎬",
+      "image": "",
+      "video": "https://files.catbox.moe/lnnlxq.mp4"
+    }
+  ]
+}

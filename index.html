@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Yılbaşı Kasası</title>
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{
+  --bg:#0e2a20;--panel:#0a1914;--line:#2f5645;--accent:#ffd35a;--text:#fff4e0;--mute:#9dbfae;--red:#b3222d;
+  --r2:#4b69ff;--r3:#8847ff;--r4:#d32ce6;--r5:#eb4b4b;--r6:#e4ae39;
+  --side:208px;box-sizing:border-box;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:radial-gradient(ellipse at 60% 0%,#1d5a41 0%,var(--bg) 60%,#07150f 100%);color:var(--text);font-family:"Rajdhani","Segoe UI",Arial,sans-serif;font-size:17px}
+body::before,body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:1}
+body::before{background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),radial-gradient(2px 2px at 90px 120px,#fff,transparent),radial-gradient(3px 3px at 160px 60px,#fff,transparent),radial-gradient(2px 2px at 60px 180px,#fff,transparent);background-size:200px 200px;opacity:.5;animation:snow 14s linear infinite}
+body::after{background-image:radial-gradient(4px 4px at 50px 70px,#fff,transparent),radial-gradient(3px 3px at 200px 190px,#fff,transparent),radial-gradient(4px 4px at 130px 250px,#fff,transparent);background-size:310px 310px;opacity:.38;animation:snow2 9s linear infinite}
+@keyframes snow{to{background-position:-40px 200px}}
+@keyframes snow2{to{background-position:60px 310px}}
+
+/* menü */
+.side{position:fixed;top:0;left:0;bottom:0;width:var(--side);z-index:5;display:flex;flex-direction:column;background:var(--panel);border-right:1px solid var(--line);padding:calc(16px + env(safe-area-inset-top,0px)) 0 calc(14px + env(safe-area-inset-bottom,0px))}
+.side::after{content:"";position:absolute;top:0;right:-1px;bottom:0;width:6px;background:repeating-linear-gradient(135deg,#f6f1e6 0 9px,var(--red) 9px 18px)}
+.brand{display:flex;align-items:center;gap:10px;padding:0 20px 16px 18px;margin-bottom:10px;border-bottom:1px solid var(--line);cursor:pointer}
+.brand .tree{font-size:28px;line-height:1}
+.brand span{font-size:19px;font-weight:700;line-height:1.05}
+nav{display:flex;flex-direction:column;gap:2px;flex:1;padding-right:6px}
+.nv{display:flex;align-items:center;gap:12px;width:100%;font:inherit;font-weight:600;font-size:17px;color:var(--mute);background:none;border:0;border-left:3px solid transparent;padding:11px 15px;text-align:left;cursor:pointer}
+.nv .ic{font-size:19px;width:24px;text-align:center}
+.nv:hover,.nv.on{background:color-mix(in srgb,var(--c) 18%,transparent);color:var(--text);border-left-color:var(--c)}
+.nv:focus-visible{outline:2px solid #fff;outline-offset:-2px;color:var(--text)}
+.greet{margin-top:auto;margin-bottom:10px;padding:10px 14px;text-align:center;font-weight:700;color:var(--accent);font-size:16px;line-height:1.2}
+.greet small{display:block;color:var(--mute);font-weight:600;font-size:13px;margin-top:2px}
+.nv.out{border-top:1px solid var(--line)}
+
+/* ışıklar, üst çubuk */
+.lights{position:fixed;top:0;left:var(--side);right:0;height:34px;z-index:4;pointer-events:none;display:flex;justify-content:space-between;padding:0 18px;border-top:2px solid #05100b}
+.lights i{display:block;position:relative;width:11px;height:16px;margin-top:3px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:var(--c);box-shadow:0 0 12px 2px var(--c);animation:tw 1.8s ease-in-out infinite}
+.lights i:nth-child(even){margin-top:9px}
+.lights i::before{content:"";position:absolute;left:2px;right:2px;top:-4px;height:5px;background:#05100b;border-radius:2px}
+@keyframes tw{0%,100%{opacity:1}50%{opacity:.4}}
+.top{position:fixed;top:0;left:var(--side);right:0;height:68px;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:calc(20px + env(safe-area-inset-top,0px)) 18px 0}
+.count{color:var(--mute);font-weight:600}
+.count b{color:var(--text);font-variant-numeric:tabular-nums;margin-left:4px}
+.bal{background:var(--panel);border:1px solid var(--line);border-bottom:3px solid var(--accent);border-radius:3px;padding:6px 14px;font-weight:600;color:var(--mute);white-space:nowrap}
+.bal b{color:var(--accent);font-size:19px;margin:0 3px 0 4px}
+
+.main{position:relative;z-index:2;margin-left:var(--side);padding:calc(68px + env(safe-area-inset-top,0px)) 18px 64px;min-height:100%;display:flex}
+.view{flex:1;min-width:0;display:flex;flex-direction:column}
+.ground{position:fixed;left:var(--side);right:0;bottom:0;height:46px;z-index:3;pointer-events:none;background:radial-gradient(70px 36px at 40px 100%,#eef6ff 97%,transparent) 0 100%/110px 46px repeat-x,radial-gradient(55px 26px at 95px 100%,#d5e6f5 97%,transparent) 0 100%/130px 46px repeat-x;opacity:.92}
+.toast{position:fixed;left:calc(50% + var(--side)/2);bottom:60px;transform:translate(-50%,20px);background:var(--panel);border:1px solid var(--accent);border-radius:3px;padding:10px 18px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:12}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* envanter, mağaza, ayarlar */
+.vh{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 14px}
+.vh h2{margin:0;font-size:26px}
+.vh .sub{color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.card{background:linear-gradient(to top,color-mix(in srgb,var(--c) 28%,transparent),transparent 75%),var(--panel);border:1px solid var(--line);border-bottom:4px solid var(--c);border-radius:3px;padding:12px 10px 10px;text-align:center;display:flex;flex-direction:column;gap:3px}
+.card .ic{font-size:46px;line-height:1.1}
+.card .nm{font-weight:700}
+.card .rr{font-size:13px;color:var(--c);font-weight:700}
+.card .pr{color:var(--accent);font-weight:700}
+.card .b{margin-top:6px}
+.b{font:inherit;font-weight:700;cursor:pointer;border:0;border-radius:3px;padding:7px 12px;background:var(--accent);color:#1a1205}
+.b:hover:not(:disabled){filter:brightness(1.1)}
+.b:disabled{opacity:.45;cursor:not-allowed}
+.b.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.b:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.empty{border:1px dashed var(--line);border-radius:4px;padding:32px;text-align:center;color:var(--mute)}
+.set{display:grid;gap:10px;max-width:520px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:12px 14px}
+.row small{display:block;color:var(--mute)}
+.sw{position:relative;width:46px;height:26px;flex:none}
+.sw input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer;z-index:1}
+.sw span{position:absolute;inset:0;background:#26382f;border:1px solid var(--line);border-radius:13px}
+.sw span::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#cfe3d8;transition:transform .15s}
+.sw input:checked+span{background:#2e9e63}
+.sw input:checked+span::after{transform:translateX(20px)}
+.sw input:focus-visible+span{outline:2px solid #fff;outline-offset:2px}
+body.no-snow::before,body.no-snow::after{display:none}
+body.no-lights .lights{display:none}
+body.no-count .count{visibility:hidden}
+
+/* video resimleri */
+.th{display:block;background:#000;border-radius:2px}
+.item .mv{flex:1;min-height:0;display:grid;place-items:center;overflow:hidden;border-radius:2px}
+.item .th{width:100%;height:100%;object-fit:cover}
+.card .th{width:100%;aspect-ratio:16/9;object-fit:cover;margin-bottom:4px}
+.big .th{width:min(380px,74vw);height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:4px;box-shadow:0 0 0 3px var(--accent),0 0 40px rgba(255,211,90,.55)}
+/* görsel / emoji */
+.ic img{height:1.1em;width:auto;max-width:100%;object-fit:contain;display:block}
+
+/* kasa çarkı */
+.home{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+.roulette{position:relative;overflow:hidden;background:var(--panel);border:2px solid var(--line);box-shadow:0 10px 40px rgba(0,0,0,.45);border-radius:4px;height:170px;width:min(1000px,100%);cursor:pointer}
+.roulette:focus-visible{outline:2px solid #fff;outline-offset:6px}
+.track{position:absolute;top:0;left:0;height:100%;display:flex;will-change:transform}
+.item{width:150px;flex:none;height:100%;padding:8px;border-right:1px solid #12281f;display:flex;flex-direction:column;justify-content:flex-end;position:relative;background:linear-gradient(to top,color-mix(in srgb,var(--c) 30%,transparent),transparent 70%)}
+.item::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--c)}
+.item .ic{font-size:56px;text-align:center;flex:1;display:grid;place-items:center;min-height:0}
+.item .nm{font-size:15px;line-height:1.15;text-align:center;padding-bottom:6px}
+.item.win{box-shadow:inset 0 0 0 2px var(--accent);background:linear-gradient(to top,color-mix(in srgb,var(--accent) 45%,transparent),transparent 80%)}
+.marker{position:absolute;left:50%;top:0;bottom:0;width:3px;margin-left:-1.5px;background:var(--accent);z-index:2;box-shadow:0 0 12px var(--accent)}
+.fade{position:absolute;top:0;bottom:0;width:60px;z-index:1;pointer-events:none}
+.fade.l{left:0;background:linear-gradient(to right,var(--panel),transparent)}
+.fade.r{right:0;background:linear-gradient(to left,var(--panel),transparent)}
+.hint{position:absolute;inset:0;z-index:3;display:grid;place-items:center;font-size:24px;font-weight:700;background:rgba(10,25,20,.6);transition:opacity .2s;text-align:center;padding:0 10px}
+.hint.off{opacity:0;pointer-events:none}
+.caseinfo{color:var(--mute);font-weight:600}
+
+/* açılış animasyonu */
+.ov{position:fixed;inset:0;z-index:10;display:none;place-items:center;background:rgba(4,14,9,.86);cursor:pointer;overflow:hidden}
+.ov.on{display:grid;animation:fadein .3s both}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+.ovstage{display:grid;place-items:center;width:min(720px,92vw)}
+.ovstage>*{grid-area:1/1}
+.big{font-size:150px;line-height:1;filter:drop-shadow(0 0 30px rgba(255,211,90,.55));animation:grow .9s cubic-bezier(.2,1.4,.4,1) both}
+.big.shake{animation:shake .95s ease-in-out both}
+.big.pop{animation:popout .45s ease-in forwards}
+@keyframes grow{from{transform:scale(.2)}to{transform:scale(1)}}
+@keyframes shake{0%{transform:rotate(0) scale(1)}15%{transform:rotate(-12deg) scale(1.08)}30%{transform:rotate(11deg) scale(1.14)}45%{transform:rotate(-14deg) scale(1.2)}60%{transform:rotate(13deg) scale(1.26)}80%{transform:rotate(-8deg) scale(1.34)}100%{transform:rotate(0) scale(1.4)}}
+@keyframes popout{from{transform:scale(1.4);opacity:1}to{transform:scale(2.4);opacity:0}}
+.flash{width:40px;height:40px;border-radius:50%;background:#fff;opacity:0;pointer-events:none}
+.flash.go{animation:flash .6s ease-out}
+@keyframes flash{0%{opacity:.95;transform:scale(1)}100%{opacity:0;transform:scale(34)}}
+.reveal{display:none;flex-direction:column;align-items:center;text-align:center}
+.reveal.on{display:flex;animation:revealin .75s cubic-bezier(.2,1.5,.4,1) both}
+@keyframes revealin{from{transform:scale(.2);opacity:0}to{transform:scale(1);opacity:1}}
+.reveal .ic{font-size:140px;line-height:1.1;filter:drop-shadow(0 0 30px var(--c))}
+.reveal .rar{font-size:20px;color:var(--c);font-weight:700}
+.reveal .rn{font-size:36px;font-weight:700}
+.reveal .rv{width:min(640px,88vw);max-height:54vh;background:#000;border-radius:4px;box-shadow:0 0 0 2px var(--c),0 0 40px color-mix(in srgb,var(--c) 55%,transparent);margin-bottom:8px;cursor:default}
+.reveal .tap{font-size:15px;opacity:.65;margin-top:14px}
+.conf{position:absolute;left:50%;top:50%;width:10px;height:14px;background:var(--k);animation:fly 1.4s cubic-bezier(.1,.8,.3,1) forwards;pointer-events:none}
+@keyframes fly{0%{transform:translate(-50%,-50%) rotate(0);opacity:1}100%{transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) rotate(var(--rot));opacity:0}}
+
+@media (max-width:700px){
+  :root{--side:60px}
+  .brand span,.nv .lb,.greet{display:none}
+  .brand{justify-content:center;padding:0 6px 14px 0}
+  .nv{justify-content:center;padding:12px 0}
+  .main{padding-left:12px;padding-right:12px}
+  .count{font-size:14px}
+  .item{width:116px}.item .ic{font-size:44px}.big{font-size:120px}.reveal .ic{font-size:110px}
+}
+@media (prefers-reduced-motion:reduce){body::before,body::after,.lights i{animation:none}.toast{transition:none}.marker{box-shadow:none}.ov *{animation:none!important}}
+</style>
+</head>
+<body>
+<aside class="side">
+  <div class="brand" id="brand" role="button" tabindex="0" aria-label="Ana sayfa"><div class="tree" aria-hidden="true">🎄</div><span>Yılbaşı<br>Kasası</span></div>
+  <nav>
+    <button class="nv" style="--c:var(--r6)" data-v="ana" aria-label="Kasa"><span class="ic">🎁</span><span class="lb">Kasa</span></button>
+    <button class="nv" style="--c:var(--r3)" data-v="envanter" aria-label="Envanter"><span class="ic">🧦</span><span class="lb">Envanter</span></button>
+    <button class="nv" style="--c:var(--r2)" data-v="magaza" aria-label="Mağaza"><span class="ic">🎅</span><span class="lb">Mağaza</span></button>
+    <button class="nv" style="--c:var(--r4)" data-v="ayarlar" aria-label="Ayarlar"><span class="ic">🔔</span><span class="lb">Ayarlar</span></button>
+    <div class="greet">🎅 Mutlu Yıllar<small>2027</small></div>
+    <button class="nv out" style="--c:var(--r5)" data-m="Çıkış" aria-label="Çıkış"><span class="ic">⛄</span><span class="lb">Çıkış</span></button>
+  </nav>
+</aside>
+<div class="lights" id="lights" aria-hidden="true"></div>
+<header class="top">
+  <div class="count" id="count">🎆 Yeni yıla:<b>--</b></div>
+  <div class="bal">🎁 Bakiye:<b id="bal">0</b> ₺</div>
+</header>
+<main class="main"><section class="view" id="view" aria-live="polite"></section></main>
+<div class="ground" aria-hidden="true"></div>
+
+<div class="ov" id="ov" role="dialog" aria-live="polite">
+  <div class="ovstage">
+    <div class="big ic" id="big"></div>
+    <div class="flash" id="flash"></div>
+    <div class="reveal" id="reveal"></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
